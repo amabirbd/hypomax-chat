@@ -102,6 +102,10 @@ export class MessagesService {
       });
     }
 
+    console.log(content)
+    console.log(roomId)
+    console.log(user)
+
     const trimmedContent = content.trim();
     if (trimmedContent.length === 0 || trimmedContent.length > 1000) {
       throw new UnprocessableEntityException({

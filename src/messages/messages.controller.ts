@@ -37,6 +37,7 @@ export class MessagesController {
     @Body() body: CreateMessageDto,
     @CurrentUser() user: SessionUser,
   ) {
+    console.log(roomId, body, user)
     return this.messagesService.postMessage(roomId, body.content, user);
   }
 }
