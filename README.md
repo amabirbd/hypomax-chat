@@ -2,6 +2,13 @@
 
 Backend implementation for the Anonymous Chat interview task.
 
+## Deployment
+
+- Live API (Render): [https://hypomax-chat.onrender.com/](https://hypomax-chat.onrender.com/)
+- Hosting: Render
+- Redis: Upstash
+- Database: Neon Postgres
+
 ## Getting Started
 
 1. Install dependencies:
